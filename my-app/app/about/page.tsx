@@ -41,7 +41,7 @@ export default function AboutPage() {
                 <div className="relative rounded-2xl overflow-hidden shadow-lg shadow-[#112250]/5 transform transition-transform duration-500 hover:scale-[1.02]">
                   <img
                     src="/marcia.webp"
-                    alt="Marcia Edmondson - Youthful Glow Studio"
+                    alt="Marcia - Youthful Glow Studio"
                     className="w-full h-auto object-cover block"
                   />
                 </div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
                 <p>
                   At Youthful Glow Studio, skincare is more than a routine it's
                   an act of self-care, confidence, and connection. Founded by{" "}
-                  <strong className="text-[#112250]">Marcia Edmondson</strong>,
+                  <strong className="text-[#112250]">Marcia</strong>,
                   a double-certified professional esthetician, the studio
                   was created from a genuine love for working with people and
                   helping them feel confident in their skin.
